@@ -1,6 +1,6 @@
 # Bill of Materials
 
-Consider the following bill of materials as reference for this project. Additionally, you will need to purchase a Cheersonic Ultrasonic Spray System UCA120 from your local reseller. Ensure that a 2-wire control line is provided with your purchase. Cheersonic will also provide a customized nozzle fixture to allow their nozzle to be installed on your Nadetech equipment. Please provide them with the necessary measurements.
+Consider the following bill of materials as reference for this project. 
 
 | Description                              | Manufacturer code | Quantity   |
 |------------------------------------------|-------------------|------------|
@@ -9,8 +9,16 @@ Consider the following bill of materials as reference for this project. Addition
 | Seeed Studio Grove - RS485               | 103020193         | 1 unit     |
 | Jumper wires, male-male                  | 4110-40           | 20 units   |
 | RS PRO PCB Terminal Block                | 304-03-516        | 5 units    |
-| Power Supply for Arduino, 12 V, 1000 mA  |                   | 1 unit     |
-| 100 kΩ resistor                          |                   | 1 unit     |
+| 1.2 kΩ resistor                          |                   | 1 unit     |
 | 120 Ω resistor                           |                   | 1 unit     |
 | USB Cable for Arduino                    |                   | 1 unit     |
 | IRLZ44N MOSFET                           | IRLZ44NPBF        | 1 unit     |
+
+Additionally, you will need to purchase a Cheersonic Ultrasonic Spray System UCA120 from your local reseller.
+
+Ensure that a 2-wire control line is provided with your purchase, as in the following picture.
+
+![Example of Cheersonic control line](./resources/Cheersonic_control_line.jpg)
+
+Cheersonic will also provide a customized nozzle fixture to allow their nozzle to be installed on your Nadetech equipment. Please provide them with the necessary measurements.
+
