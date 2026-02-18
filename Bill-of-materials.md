@@ -18,7 +18,7 @@ Additionally, you will need to purchase a Cheersonic Ultrasonic Spray System UCA
 
 Ensure that a 2-wire control line is provided with your purchase, as in the following picture.
 
-![Example of Cheersonic control line](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/Nadetech_Cheersonic_interface/Cheersonic_control_line.png)
+![Example of Cheersonic control line](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/Cheersonic_control_line.png)
 
 Cheersonic will also provide a customized nozzle fixture to allow their nozzle to be installed on your Nadetech equipment. Please provide them with the necessary measurements.
 
