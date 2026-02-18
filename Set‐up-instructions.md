@@ -30,11 +30,22 @@ Perform connections between the Seeed Studio Grove board and the A/B/GND pins of
 
 Also connect the two wires of the Cheersonic control line, as represented in the circuit diagram. Be careful to respect the color code of the two wires, as inverting the polarity would lead to incorrect operation of the MOSFTE component.
 
+  ![Cheersonic control line](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/Cheersonic_control_line.jpg) 
+
 Now, you need to provide power the the Arduino board. To do so, open the lateral panel to access the electronics cabinet of the Nadetech equipment. As shown in the picture, connect the USB cable to the available port. This will only be used to power the Arduino, and not to transfer data. Then, pass the USB cable to the hole to reach the Arduino board located inside the upper compartment. Close the lateral compartment.
 
   ![Power the Arduino board via USB](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/USB_cable_connections.png) 
 
 Finally, pass the cable that will connect the US nozzle to the US generator. You can follow the path of the cable already installed.
 
-4. Close the upper compartment. You should pass through it: the 220 V power socket (from step 2), the two-wires Cheersonic control line (from step 3) and the US nozzle cable (also from step 3). Place the Cheersonic US generator on top of the upper compartment, and connect the required cables.
-Optional: Secure the device in place to prevent accidental falling. You may 3D print four pieces of [this corner bracket](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/corner_bracket.stl), and use double adhesive tape to attach them. 
+4. Inside the deposition chamber, replace the original Nadetech nozzle with the new one from Cheersonic. In our case, the mount holes did not match between the Cheersonic nozzle and the Nadetech equipment, thus we 3D printed the adapter shown in the following picture. You can download the 3D moldels here: [left part](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/US_head_adapter_left.stl), [right part](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/US_head_adapter_right.stl).
+
+ ![Cheersonic nozzle installed](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/Cheersonic_nozzle_detail.jpg)
+
+5. Close the upper compartment. You should pass through it: the 220 V power socket (from step 2), the two-wires Cheersonic control line (from step 3) and the US nozzle cable (also from step 3). Place the Cheersonic US generator on top of the upper compartment, and connect the required cables.
+
+  ![Cheersonic US generator installed](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/Cheersonic_generator_installed.png)
+
+**Optional**: Secure the device in place to prevent accidental falling. You may 3D print four pieces of [this corner bracket](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/corner_bracket.stl), and use double adhesive tape to attach them. 
+
+**Optional**: print [this sign](https://github.com/giacomos97/Nadetech-to-Cheersonic-USC/blob/main/resources/documentation_sign.pdf) and attach it to the instrument to provide future users with a reference to this Github guide!
